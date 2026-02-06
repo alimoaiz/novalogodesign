@@ -1,0 +1,82 @@
+[
+    {
+        "customer_name": "test",
+        "email": "test3@gmail.com",
+        "phone": "test",
+        "entry_id": "LF-690a3a2974d10",
+        "status": "Pending",
+        "submission_date": "2025-11-04 18:38:49"
+    },
+    {
+        "customer_name": "Shane ",
+        "email": "shanebiggs123@outlook.ie",
+        "phone": "0424007155",
+        "entry_id": "LF-690a709537bac",
+        "status": "Pending",
+        "submission_date": "2025-11-04 21:31:01"
+    },
+    {
+        "customer_name": "test",
+        "email": "test3@gmail.com",
+        "phone": "123",
+        "entry_id": "LF-690a81f53eeee",
+        "status": "Pending",
+        "submission_date": "2025-11-04 22:45:09"
+    },
+    {
+        "customer_name": "Sean Lynch",
+        "email": "sean-p-lynch@live.co.uk",
+        "phone": "0457439391",
+        "entry_id": "LF-690a82fa22ddc",
+        "status": "Pending",
+        "submission_date": "2025-11-04 22:49:30"
+    },
+    {
+        "customer_name": "Sean Lynch",
+        "email": "sean-p-lynch@live.co.uk",
+        "phone": "0457439391",
+        "entry_id": "LF-690a82fb4c2bc",
+        "status": "Pending",
+        "submission_date": "2025-11-04 22:49:31"
+    },
+    {
+        "customer_name": "Muhammad Zayan",
+        "email": "hafizmuhammadzayan786@gmail.com",
+        "phone": "03180848882",
+        "entry_id": "LF-690a83bdd2bdc",
+        "status": "Pending",
+        "submission_date": "2025-11-04 22:52:45"
+    },
+    {
+        "customer_name": "Muhammad Zayan",
+        "email": "hafizmuhammadzayan786@gmail.com",
+        "phone": "03180848882",
+        "entry_id": "LF-690a85c0e4b0c",
+        "status": "Pending",
+        "submission_date": "2025-11-04 23:01:20"
+    },
+    {
+        "customer_name": "Muhammad Zayan",
+        "email": "hafizmuhammadzayan786@gmail.com",
+        "phone": "03180848882",
+        "entry_id": "LF-690a8f3a5bf8f",
+        "status": "Pending",
+        "submission_date": "2025-11-05 00:41:46"
+    },
+    {
+        "customer_name": "Muhammad Zayan",
+        "email": "hafizmuhammadzayan786@gmail.com",
+        "phone": "03180848882",
+        "entry_id": "LF-690a8fb79900b",
+        "status": "Pending",
+        "submission_date": "2025-11-05 00:43:51"
+    },
+    {
+        "customer_name": "Muhammad Zayan",
+        "email": "hafizmuhammadzayan786@gmail.com",
+        "phone": "03180848882",
+        "entry_id": "LF-690a8fbccaa64",
+        "status": "Pending",
+        "submission_date": "2025-11-05 00:43:56"
+    }
+]
